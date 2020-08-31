@@ -8,7 +8,11 @@
 
 ## Abstractions
 
-## Implementation
+## Back-end
+
+## Front-end
+
+## Raspberri Pi
 
 # How to use
 
